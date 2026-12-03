@@ -1,0 +1,59 @@
+{
+    "datasets": [
+        {
+            "dataset": "early",
+            "records": 368609,
+            "columns": 13,
+            "duplicate_ids": 0,
+            "earliest_date": "2020-01-01",
+            "latest_date": "2025-11-01",
+            "missing_values": {
+                "Country": 857,
+                "Server_Family": 1884,
+                "Encoding": 1615
+            },
+            "source_distribution": {
+                "part2": 196123,
+                "part3": 172486
+            },
+            "status": "PASSED"
+        },
+        {
+            "dataset": "post_incident",
+            "records": 361837,
+            "columns": 15,
+            "duplicate_ids": 0,
+            "earliest_date": "2020-01-01",
+            "latest_date": "2025-11-01",
+            "missing_values": {
+                "Country": 814,
+                "Server_Family": 1796,
+                "Encoding": 1554
+            },
+            "source_distribution": {
+                "part2": 196122,
+                "part3": 165715
+            },
+            "status": "PASSED"
+        },
+        {
+            "dataset": "comparison",
+            "records": 361837,
+            "columns": 13,
+            "duplicate_ids": 0,
+            "earliest_date": "2020-01-01",
+            "latest_date": "2025-11-01",
+            "missing_values": {
+                "Country": 814,
+                "Server_Family": 1796,
+                "Encoding": 1554
+            },
+            "source_distribution": {
+                "part2": 196122,
+                "part3": 165715
+            },
+            "status": "PASSED"
+        }
+    ],
+    "matched_cohort_status": "PASSED"
+}

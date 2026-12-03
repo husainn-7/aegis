@@ -1,0 +1,21 @@
+{
+    "Ransom_Only": {
+        "Intercept": 8395.337803353288,
+        "Coefficients": {
+            "Ransom": 987.9897918570366
+        }
+    },
+    "DownTime_Only": {
+        "Intercept": 13253.933798552493,
+        "Coefficients": {
+            "DownTime": 1613.7673166326438
+        }
+    },
+    "Numerical_Only": {
+        "Intercept": 669.0466274446626,
+        "Coefficients": {
+            "Ransom": 990.2199256521899,
+            "DownTime": 1683.466680684081
+        }
+    }
+}

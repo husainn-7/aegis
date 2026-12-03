@@ -1,0 +1,240 @@
+/* =========================================
+   AEGIS INTELLIGENCE SYSTEM
+   Black and Gold Design System
+   ========================================= */
+
+:root {
+    --gold: #C5A36A;
+    --background: #090909;
+    --panel: #141414;
+    --border: #292929;
+    --text: #EEEEEE;
+    --muted: #AAAAAA;
+}
+
+/* MAIN LAYOUT */
+
+.block-container {
+    padding-top: 1.8rem !important;
+    padding-bottom: 2rem !important;
+    max-width: 1600px !important;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: var(--background);
+}
+
+[data-testid="stVerticalBlock"] {
+    gap: 0.85rem;
+}
+
+hr {
+    margin: 1rem 0 !important;
+    border-color: var(--border) !important;
+}
+
+/* TYPOGRAPHY */
+
+h1 {
+    font-size: 2.3rem !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.7px;
+}
+
+h2 {
+    font-size: 1.65rem !important;
+    font-weight: 650 !important;
+}
+
+h3 {
+    font-size: 1.25rem !important;
+    font-weight: 600 !important;
+}
+
+/* SIDEBAR */
+
+[data-testid="stSidebar"] {
+    background: #101010;
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] hr {
+    margin: 0.8rem 0 !important;
+}
+
+[data-testid="stSidebar"] 
+[data-testid="stRadio"] label {
+    padding: 10px 12px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    transition: background 0.2s ease;
+}
+
+[data-testid="stSidebar"] 
+[data-testid="stRadio"] label:hover {
+    background: #1C1C1C;
+    border-color: #333333;
+}
+
+[data-testid="stSidebar"] 
+[data-testid="stRadio"] label:has(input:checked) {
+    background: #282218;
+    border-color: #665638;
+    color: var(--gold);
+}
+
+/* METRIC CARDS */
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #181818,
+        #111111
+    );
+    border: 1px solid #303030;
+    border-top: 2px solid var(--gold);
+    border-radius: 5px;
+    padding: 15px 18px !important;
+    min-height: 100px;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--gold);
+    font-size: 1.9rem !important;
+    font-weight: 600;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #BBBBBB;
+    font-size: 0.85rem;
+}
+
+/* BRANDING */
+
+.aegis-brand {
+    color: var(--gold);
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: 12px;
+    line-height: 1.15;
+    margin: 0;
+}
+
+.aegis-subtitle {
+    color: #999999;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+
+.system-label {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.system-status {
+    color: #729C85;
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+/* RESEARCH PANELS */
+
+.intel-panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--gold);
+    border-radius: 4px;
+    padding: 16px 20px;
+    margin: 8px 0;
+}
+
+.intel-panel p {
+    margin-bottom: 0;
+}
+
+.research-note {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+/* PREDICTION ENGINE */
+
+.prediction-value {
+    color: var(--gold);
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1.2;
+}
+
+.prediction-panel {
+    background: var(--panel);
+    border: 1px solid #594B34;
+    border-radius: 6px;
+    padding: 22px;
+}
+
+/* BUTTONS */
+
+[data-testid="stDownloadButton"] button,
+[data-testid="stButton"] button {
+    border: 1px solid #665638;
+    border-radius: 4px;
+    color: var(--gold);
+    font-size: 13px;
+}
+
+[data-testid="stDownloadButton"] button:hover,
+[data-testid="stButton"] button:hover {
+    background: #282218;
+    border-color: var(--gold);
+}
+
+/* TABLES */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+/* VISUALISATIONS */
+
+[data-testid="stImage"] {
+    border-radius: 4px;
+}
+
+[data-testid="stPlotlyChart"] {
+    border-radius: 5px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .block-container {
+        padding: 1rem !important;
+    }
+
+    .aegis-brand {
+        font-size: 32px;
+        letter-spacing: 7px;
+    }
+
+    .prediction-value {
+        font-size: 32px;
+    }
+
+    h1 {
+        font-size: 1.8rem !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.5rem !important;
+    }
+}

@@ -1,0 +1,32 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Testing cache
+.pytest_cache/
+
+# Private and local datasets
+data/processed/
+
+# Generated model binaries
+models/*.pkl
+models/*.joblib
+models/*.json
+artifacts/
+
+# Environment variables
+.env
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+Thumbs.db
+.DS_Storedashboard/app_backup.py
+upgrade_dashboard.py
+
+/dashboard/app_backup.py
+/upgrade_dashboard.py

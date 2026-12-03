@@ -1,0 +1,34 @@
+{
+    "splits": [
+        {
+            "Split": "train",
+            "Records": 247905,
+            "Percentage": 68.51,
+            "Start_Date": "2020-01-01",
+            "End_Date": "2023-12-31",
+            "Part2_Records": 134261,
+            "Part3_Records": 113644
+        },
+        {
+            "Split": "validation",
+            "Records": 62063,
+            "Percentage": 17.15,
+            "Start_Date": "2024-01-01",
+            "End_Date": "2024-12-31",
+            "Part2_Records": 33666,
+            "Part3_Records": 28397
+        },
+        {
+            "Split": "test",
+            "Records": 51869,
+            "Percentage": 14.33,
+            "Start_Date": "2025-01-01",
+            "End_Date": "2025-11-01",
+            "Part2_Records": 28195,
+            "Part3_Records": 23674
+        }
+    ],
+    "incident_id_overlap": false,
+    "chronological_overlap": false,
+    "experiment_alignment": "PASSED"
+}

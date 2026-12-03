@@ -1,0 +1,3 @@
+Nominal_Coverage_Percent,Observed_Coverage_Percent,Absolute_Error_Threshold,Mean_Interval_Width,Covered_Observations,Total_Observations
+90,90.07306869228248,9898.921667111304,19486.712711962733,46720,51869
+95,95.13967880622337,11842.243603099972,22996.566341834678,49348,51869

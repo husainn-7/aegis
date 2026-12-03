@@ -1,0 +1,8 @@
+{
+    "calibration_period": 2024,
+    "absolute_error_p90": 9898.921667111304,
+    "absolute_error_p95": 11842.243603099972,
+    "observations": 62063,
+    "method": "Empirical validation residual quantiles",
+    "test_coverage_verified": false
+}

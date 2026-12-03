@@ -1,0 +1,18 @@
+{
+    "selection_period": 2024,
+    "evaluation_period": 2025,
+    "selection_metric": "Validation RMSE",
+    "models": {
+        "early": {
+            "model": "Dummy_Mean",
+            "filename": "early_dummy_mean.joblib",
+            "features": 9
+        },
+        "post_incident": {
+            "model": "Numerical_Linear_Regression",
+            "filename": "ablation_numerical_only.joblib",
+            "features": 2
+        }
+    },
+    "refitted_on_test_data": false
+}

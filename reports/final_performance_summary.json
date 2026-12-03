@@ -1,0 +1,6 @@
+{
+    "RMSE_Reduction_Percent": 64.24726970086012,
+    "MAE_Reduction_Percent": 55.97328602319179,
+    "R2_Improvement": 0.8721898749161157,
+    "Matched_Test_Observations": 51869
+}

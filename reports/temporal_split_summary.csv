@@ -1,0 +1,4 @@
+Split,Records,Percentage,Start_Date,End_Date,Part2_Records,Part3_Records
+train,247905,68.51,2020-01-01,2023-12-31,134261,113644
+validation,62063,17.15,2024-01-01,2024-12-31,33666,28397
+test,51869,14.33,2025-01-01,2025-11-01,28195,23674
